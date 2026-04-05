@@ -1,0 +1,4 @@
+dependencies:
+  espressif/esp_lcd_st77916:
+    version: "*"
+    override_path: "../../managed_components/espressif__esp_lcd_st77916"
